@@ -7,22 +7,22 @@ class Stitchfs < Formula
   on_macos do
     on_arm do
       url "https://github.com/eric-frost/stitchfs/releases/download/v0.4.0/stitchfs_0.4.0_darwin_arm64.tar.gz"
-      sha256 "f41c40445fdebce1f1f3e55c7f219ca88c68513a7d37cce77d5545f54732c6e8"
+      sha256 "748f64d3c718ecf45e0d24fbb7e141653046c525981d2f4d37eda725961f59ec"
     end
     on_intel do
       url "https://github.com/eric-frost/stitchfs/releases/download/v0.4.0/stitchfs_0.4.0_darwin_amd64.tar.gz"
-      sha256 "f734b6f15057dbd9cb1ea14829707eebcc4f18e585ecb6f1680d3422cea87163"
+      sha256 "692c8b66187eaae61c6e006bc47ceb6503e480a5d5b124d6702d915a9da56cc0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/eric-frost/stitchfs/releases/download/v0.4.0/stitchfs_0.4.0_linux_arm64.tar.gz"
-      sha256 "35d881a82497f6cc69e38f66bb2a618af5cd3da9d0d44a781464b7757c1463a7"
+      sha256 "d97632bdb87b95cdd86ccb793211f79a71cd33b6a04e5a8aed0e926cb273f164"
     end
     on_intel do
       url "https://github.com/eric-frost/stitchfs/releases/download/v0.4.0/stitchfs_0.4.0_linux_amd64.tar.gz"
-      sha256 "6dd5caf0e044bd049c5dac4c555e02628fd5db334ef8074757bd0629b0995089"
+      sha256 "43a8d9e5e47ecf7354acf16c2cad1466cd1a8374f528ac6bd6d2c62a5898bca8"
     end
   end
 
